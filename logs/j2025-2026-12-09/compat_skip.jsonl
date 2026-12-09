@@ -1,0 +1,76 @@
+{"id": "MLB5386387951", "title": "Distribuição Authomix Kc9509 Peugeot 207 1.4 2008-2014", "parsed": {"b": "peugeot", "m": "2008", "y": [2008, 2014], "e": ["1.4"]}, "result": "skip", "why": "zero_products"}
+{"id": "MLB7804551812", "title": "Distribuição Authomix Kc9948 Hyundai I30 2.0 1975-2012", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5386414779", "title": "Bomba D'água Nakata Nkba17420 Hyundai I30 2.0 1975-2012", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB7804548080", "title": "Servo Freio Controil C-5641 Chevrolet Classic 1.0 2003-2008", "parsed": {"b": "chevrolet", "m": "classic", "y": [2003, 2008], "e": ["1.0"]}, "result": "skip", "why": "zero_products"}
+{"id": "MLB7805497706", "title": "Cabo Ignição Bosch F00099c134 Kia Sportage 2.0 1975-2010", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5385486401", "title": "Eixo Comando Metal Leve Ev0440083 Peugeot 207 1.4 2008-2015", "parsed": {"b": "peugeot", "m": "comando", "y": [2008, 2015], "e": ["1.4"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB7805343996", "title": "Sonda Lambda Bosch 0258010029 Renault Oroch 1.6 2015-2016", "parsed": {"b": "renault", "m": "oroch", "y": [2015, 2016], "e": ["1.6"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB5385803283", "title": "Junta Fixa Nakata Njh15-1482 Hyundai I30 2.0 1975-2012", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5386419441", "title": "Pastilha Freio Traseiro Fras-le Pd/457 Pd/1989 Honda Fit 1.5", "parsed": {"b": "honda", "m": "fit", "y": [1989, 1989], "e": ["1.5"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB7800589972", "title": "Sensor Rotação Bosch 0261210124 Fiat Fiorino 1.3 2007-2013", "parsed": {"b": "fiat", "m": "fiorino", "y": [2007, 2013], "e": ["1.3"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB5386362875", "title": "Junta Homocinética Fixa Direito Nakata Njh61-2029 Fiat Idea", "parsed": {"b": "fiat", "m": "idea", "y": [2029, 2029], "e": []}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB7805001014", "title": "Cilindro Mestre Skf Vkch 4745 Ford Focus 1.6 2.0 1988-2019", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5385458823", "title": "Coxim Do Motor Nakata Nb31074 Volkswagen Jetta 2.0 1984-2016", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5386360935", "title": "Suporte Torção Sampel 3160 Chevrolet Classic 1.0 2003-2007", "parsed": {"b": "chevrolet", "m": "classic", "y": [2003, 2007], "e": ["1.0"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB5386394883", "title": "Pastilha Freio Syl 1426 Volkswagen Jetta 1.4 2.0 1984-2019", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5386122179", "title": "Pastilha Freio Cobreq N1256 Hyundai Tucson 1.6 2.0 1975-2022", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5386380515", "title": "Pastilha Freio Cobreq N-1259 Hyundai I30 2.0 1975-2012", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB7805110600", "title": "Tensor Motor Skf Vkm 4945 Hyundai I30 2.0 1975-2012", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB7798110432", "title": "Bomba Direção Trw Jpr1065 Volkswagen Gol 1.6 1.8 1984-2018", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB7801478054", "title": "Bomba D'água Schadek 20040 Fiat Uno 1.6 1990-2011", "parsed": {"b": "fiat", "m": "uno", "y": [1990, 2011], "e": ["1.6"]}, "created": 28, "result": "skip", "why": "all_filtered_engine_mismatch"}
+{"id": "MLB7804532884", "title": "Amortecedor Dian Cofap Gp30568 Renault Oroch 2.0 1998-2021", "parsed": {"b": "renault", "m": "oroch", "y": [1998, 2021], "e": ["2.0"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB5386586643", "title": "Bomba D'água Schadek 20.218 Peugeot 207 1.4 2008-2015", "parsed": {"b": "peugeot", "m": "218", "y": [2008, 2015], "e": ["1.4"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB5385396699", "title": "Distribuição Dayco Ktb951 Hyundai Tucson 2.0 1975-2019", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5386414215", "title": "Cilindro Mestre Controil C-2017 Volkswagen Kombi", "parsed": {"b": "volkswagen", "m": "kombi", "y": [2017, 2017], "e": []}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB7805658290", "title": "Coxim Do Motor Nakata Nb38006 Hyundai Tucson 2.0 1975-2013", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB7804248236", "title": "Sincronizadora Gates Ks-606 Kia Sportage 2.0 1975-2019", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB7804212540", "title": "Sonda Lambda Bosch 0258007351 Volkswagen Jetta 2.0 1984-2016", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5385803281", "title": "Junta Fixa Nakata Njh15-1482 Kia Sportage 2.0 1975-2010", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB7804231662", "title": "Embreagem Sachs 3000 920 011 Fiat Idea 1.6 1.8 2010-2016", "parsed": {"b": "fiat", "m": "3000", "y": [2010, 2016], "e": ["1.6", "1.8"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB5385940825", "title": "Sapata Freio Fras-le Rn/445/cpa Renault Oroch 2.0 1998-2015", "parsed": {"b": "renault", "m": "oroch", "y": [1998, 2015], "e": ["2.0"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB5385360199", "title": "Distribuição Dayco Ktb951 Kia Sportage 2.0 1975-2010", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB7798119138", "title": "Injetor Cri Bosch 0445110682 Jeep Renegade 2.0 1956-2021", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5386284429", "title": "Bomba D'água Nakata Nkba09828 Renault Oroch 1.6 2017-2022", "parsed": {"b": "renault", "m": "oroch", "y": [2017, 2022], "e": ["1.6"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB5386542965", "title": "Cabo Ignição Bosch F00099c121 Ford Focus 1.8 2.0 1988-2005", "parsed": {"b": "ford", "m": "focus", "y": [1988, 2005], "e": ["1.8", "2.0"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB7804839240", "title": "Par Disco Fremax Bd5640 Volkswagen Jetta 1.4 2.0 1984-2020", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5386604927", "title": "Jogo De Parafuso Sabó 81233 Renault Oroch 2.0 1998-2022", "parsed": {"b": "renault", "m": "oroch", "y": [1998, 2022], "e": ["2.0"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB7805472074", "title": "Cabo Ignição Bosch F00099c134 Hyundai Tucson 2.0 1975-2014", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB7805467770", "title": "Bomba D'água Schadek 20270 Renault Oroch 2.0 1998-2022", "parsed": {"b": "renault", "m": "oroch", "y": [1998, 2022], "e": ["2.0"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB7804815150", "title": "Pastilha Freio Fras-le Pd/1457-b Pd/1989 Volkswagen Jetta", "parsed": {"b": "volkswagen", "m": "jetta", "y": [1989, 1989], "e": []}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB5385827945", "title": "Junta Fixa Nakata Njh15-1482 Hyundai Tucson 2.0 1975-2010", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB7804956536", "title": "Pastilha Freio Cobreq N-453c Renault Oroch 1.6 2.0 1998-2022", "parsed": {"b": "renault", "m": "oroch", "y": [1998, 2022], "e": ["1.6", "2.0"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB5385243113", "title": "Bomba D'água Schadek 20277 Volkswagen Jetta 2.0 1984-2016", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5385797717", "title": "Eixo Comando Metal Leve Ev0180077 Renault Clio 1.6 1996-2002", "parsed": {"b": "renault", "m": "comando", "y": [1996, 2002], "e": ["1.6"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB5386609515", "title": "Pastilha - Bb1093 Bosch 0986bb0906 Hyundai I30 2.0 1975-2012", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB7804236114", "title": "Sincronizadora Gates Ks-606 Hyundai I30 2.0 1975-2012", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5386100137", "title": "Sonda Lambda Bosch 0258006990 Renault Oroch 2.0 1998-2021", "parsed": {"b": "renault", "m": "oroch", "y": [1998, 2021], "e": ["2.0"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB7804398364", "title": "Correia Poly V Dayco 6dpk1285 Volkswagen Jetta 2.0 1984-2016", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB7804652612", "title": "Sonda Lambda Bosch 0258986627 Kia Sportage 2.0 1975-2010", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5386419439", "title": "Pastilha Freio Traseiro Fras-le Pd/457 Pd/1989 Honda City", "parsed": {"b": "honda", "m": "city", "y": [1989, 1989], "e": []}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB5385396701", "title": "Distribuição Dayco Ktb951 Hyundai I30 2.0 1975-2012", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB7805320894", "title": "Pastilha Freio Fras-le Pd/1589 Pd/1989 Kia Sportage", "parsed": {"b": "kia", "m": "sportage", "y": [1989, 1989], "e": []}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB7801491004", "title": "Bomba D'água Schadek 20040 Fiat Fiorino 1.6 1989-2011", "parsed": {"b": "fiat", "m": "fiorino", "y": [1989, 2011], "e": ["1.6"]}, "created": 40, "result": "skip", "why": "all_filtered_engine_mismatch"}
+{"id": "MLB5385624379", "title": "Distribuição Authomix Kc9619 Renault Oroch 1.6 2015-2017", "parsed": {"b": "renault", "m": "oroch", "y": [2015, 2017], "e": ["1.6"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB5385068507", "title": "Embreagem Sachs 3000 954 594 Honda Fit 1.4 1.5 2005-2021", "parsed": {"b": "honda", "m": "3000", "y": [2005, 2021], "e": ["1.4", "1.5"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB5386362325", "title": "Pastilha Freio Cobreq N-190 Ford Focus 1.6 2.0 1988-2019", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB7805343354", "title": "Pastilha Freio Cobreq N-1231c Kia Sportage 2.0 2.7 1975-2010", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB7804236134", "title": "Sincronizadora Gates Ks-606 Hyundai Tucson 2.0 1975-2019", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5386366175", "title": "Bomba D'água Nakata Nkba17420 Hyundai Tucson 2.0 1975-2016", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5385228101", "title": "Bomba D'água Schadek 20277a Volkswagen Jetta 2.0 1984-2016", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB7804627230", "title": "Sonda Lambda Bosch 0258986627 Hyundai I30 2.0 1975-2012", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5385448675", "title": "Distribuição Authomix Kc9948 Kia Sportage 2.0 1975-2023", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5382836627", "title": "Sensor Nível Bosch F000te11w5 Chevrolet Prisma 1.4 2006-2008", "parsed": {"b": "chevrolet", "m": "prisma", "y": [2006, 2008], "e": ["1.4"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB7805509132", "title": "Cabo Ignição Bosch F00099c134 Hyundai I30 2.0 1975-2012", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5381927747", "title": "Junta Fixa Nakata Njh18-1059 Volkswagen Golf 2.0 1984-1998", "parsed": {"b": "volkswagen", "m": "golf", "y": [1984, 1998], "e": ["2.0"]}, "created": 4, "result": "skip", "why": "all_filtered_engine_mismatch"}
+{"id": "MLB7804246874", "title": "Sincronizadora Gates Ks-707 Renault Oroch 1.6 2015-2017", "parsed": {"b": "renault", "m": "oroch", "y": [2015, 2017], "e": ["1.6"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB5385374601", "title": "Distribuição Dayco Ktb460 Renault Oroch 1.6 2015-2022", "parsed": {"b": "renault", "m": "oroch", "y": [2015, 2022], "e": ["1.6"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB5386366919", "title": "Pastilha Freio Cobreq N1233 Hyundai Tucson 1.6 2.0 1975-2023", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB7804413246", "title": "Sincronizadora Gates Ks-700 Renault Oroch 1.6 2015-2017", "parsed": {"b": "renault", "m": "oroch", "y": [2015, 2017], "e": ["1.6"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB7804677558", "title": "Sonda Lambda Bosch 0258986627 Hyundai Tucson 2.0 1975-2010", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5386239119", "title": "Junta Fixa Nakata Njh42-6521 Renault Oroch 2.0 1998-2015", "parsed": {"b": "renault", "m": "oroch", "y": [1998, 2015], "e": ["2.0"]}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB7804243016", "title": "Sonda Lambda Bosch 0258027077 Volkswagen Jetta 2.0 1984-2018", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB7805110572", "title": "Tensor Motor Skf Vkm 4945 Hyundai Tucson 2.0 1975-2019", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB7805320922", "title": "Pastilha Freio Fras-le Pd/1589 Pd/1989 Hyundai Tucson", "parsed": {"b": "hyundai", "m": "tucson", "y": [1989, 1989], "e": []}, "created": 0, "result": "skip", "why": "zero_products"}
+{"id": "MLB5385797719", "title": "Junta Fixa Nakata Njh20-5139 Volkswagen Jetta 2.0 1984-2016", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5386394001", "title": "Pastilha Freio Cobreq N1247 Hyundai I30 2.0 1975-2012", "result": "skip", "why": "year_range_too_wide"}
+{"id": "MLB5386366917", "title": "Pastilha Freio Cobreq N1233 Kia Sportage 2.0 2.7 1975-2010", "result": "skip", "why": "year_range_too_wide"}
